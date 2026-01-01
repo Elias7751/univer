@@ -1,0 +1,12 @@
+# Apache .htaccess Configuration
+# URL rewriting and security settings
+
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Prevent directory listing
+Options -Indexes
+
+# Custom error pages
+ErrorDocument 404 /404.php
+ErrorDocument 403 /403.php
